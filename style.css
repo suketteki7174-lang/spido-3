@@ -1,0 +1,20 @@
+#bg-blur{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    background:
+        url("images.jpg") center center / cover no-repeat;
+    filter:blur(10px);
+    transform:scale(1.1); /* cegah pinggir blur */
+    z-index:-2;
+}
+
+/* gelap halus di atas blur */
+#bg-blur::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+}
